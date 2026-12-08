@@ -1,0 +1,9 @@
+{
+  "issueId": 12,
+  "source": "azure-devops",
+  "phase": "planning",
+  "completed": ["research"],
+  "pending": ["planning", "implementation", "testing", "review"],
+  "artifacts": ["state/requirements.md"],
+  "retryCount": 0
+}
